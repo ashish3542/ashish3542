@@ -12,11 +12,19 @@ That result depends on assumptions about gasoline use and electricity generation
 
 We used 17,520 hourly observations from 2022 and 2023. We trained on earlier hours and validated on later ones in five expanding folds within 2022. This kept future observations out of each training window.
 
-Gradient boosting had the lowest average validation error among linear regression, decision tree, random forest and gradient boosting. The portfolio rerun gave the following results.
+Gradient boosting edged out random forest by just 0.18 tonnes per hour. The gap was small compared with the variation across the five validation windows.
+
+| Model | Mean validation RMSE (tonnes CO₂ per hour) | Standard deviation across folds |
+| --- | ---: | ---: |
+| Gradient boosting | 45.41 | 16.42 |
+| Random forest | 45.59 | 18.76 |
+| Decision tree | 47.59 | 17.35 |
+| Linear regression | 59.57 | 27.72 |
+
+We used gradient boosting for the 2023 evaluation.
 
 | Evaluation | Result |
 | --- | ---: |
-| Mean validation RMSE in 2022 | 45.41 tonnes CO₂ per hour |
 | 2023 RMSE | 35.66 tonnes CO₂ per hour |
 | 2023 mean absolute error | 27.09 tonnes CO₂ per hour |
 | 2023 R² | 0.900 |

@@ -1,5 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-othello_game.txt
-othello_debug.txt

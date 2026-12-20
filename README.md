@@ -1,20 +1,23 @@
 # Ashish Ghimire
 
-I’m a Computer Science student at Louisiana Tech University looking for a **Summer 2027 internship** in software engineering, cybersecurity, AI or data science.
+I study computer science at Louisiana Tech University. I’m looking for a **Summer 2027 internship** in cybersecurity or software engineering.
 
-I’m currently building the client for a team project on emergency access to hospital records. One question we’re exploring is how to let clinicians get the information they need in an emergency while keeping that access accountable.
+Right now I’m building the client for a team project on emergency access to hospital records. The question we’re working through is how a clinician can open a record in an emergency and leave enough information for someone to review that decision later.
 
-## Selected projects
+## Projects you can run
 
-- **[Othello](https://github.com/ashish3542/ashish3542/tree/main/projects/othello) · Python, Tkinter** — I built a game that lets you compare minimax with and without alpha-beta pruning on the same board. At depth four from the opening position, both searches chose D3. Pruning cut the search from 317 states to 137.
-- **[Carbon emissions modeling](https://github.com/ashish3542/ashish3542/blob/main/projects/carbon-emissions.md) · Python, scikit-learn** — Our team studied a simulated city that replaced 10,000 gasoline cars with EVs. We compared four models using chronological validation. Gradient boosting performed best and reached an R² of 0.90 on the 2023 data.
-- **[RemiCare](https://github.com/truonggiakim/remiCare) · Team project** — We connected a wearable prototype to a companion application. Our team won **Best Use of GPIO** at Louisiana Tech’s 2025 COES Annual Design and Research Conference.
-- **[TechShell](https://github.com/haydenmersky/techshell-project) · C, Unix** — Our team built a shell that parses commands, launches processes and redirects input and output.
-- **[Lost Signal](https://github.com/ashish3542/Assignment-1-Game) · Godot, GDScript** — A 3D survival game where players assign jobs to survivors, gather supplies and rebuild a transmitter.
+**[Access review](https://github.com/ashish3542/access-review)** · Python  
+Two files list four permissions each. Do they match? In the [sample data](https://github.com/ashish3542/access-review/tree/main/examples), one account can still export claims after its approval expired. The command-line tool checks each grant and writes the exceptions to JSON.
 
-## Cybersecurity
+**[Othello](https://github.com/ashish3542/othello)** · Python, Tkinter  
+I added a button to run two searches on the same board. From the opening position, both chose D3 at depth five. Alpha-beta pruning cut the number of states examined from 1,713 to 567. You can [repeat the comparison](https://github.com/ashish3542/othello/blob/main/benchmark.py) without opening the game.
 
-- Member of the winning team at Louisiana Tech’s **Cyber Storm 2026**
-- **ISACA Cybersecurity Fundamentals Certificate**, December 2026
+## Team projects
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ashish-ghimire)
+- [RemiCare](https://github.com/truonggiakim/remiCare) — We connected a wearable prototype to a companion app and won **Best Use of GPIO** at Louisiana Tech’s 2025 COES Annual Design and Research Conference.
+- [Carbon emissions study](https://github.com/ashish3542/ashish3542/blob/main/projects/carbon-emissions.md) — Would switching 10,000 EVs back to gasoline lower emissions? Our team compared four models using two years of hourly data from a simulated city.
+- [TechShell](https://github.com/haydenmersky/techshell-project) — A Unix shell written in C that parses commands, starts processes and redirects input and output.
+
+I was on Louisiana Tech’s **Cyber Storm 2026** winning team and earned the **ISACA Cybersecurity Fundamentals Certificate** in December 2026.
+
+[LinkedIn](https://www.linkedin.com/in/ashish-ghimire) · [Lost Signal, a 3D survival game in Godot](https://github.com/ashish3542/Assignment-1-Game)
